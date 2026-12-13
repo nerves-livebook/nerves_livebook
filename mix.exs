@@ -117,6 +117,7 @@ defmodule NervesLivebook.MixProject do
       {:scholar, "~> 0.4", targets: @ml_targets},
       {:phoenix_pubsub, "~> 2.0"},
       {:pinout, "~> 0.1"},
+      {:precompiled, "~> 0.10.6"},
       {:progress_bar, "~> 3.0"},
       {:ramoops_logger, "~> 0.1", targets: @all_targets},
       {:recon, "~> 2.5"},
